@@ -65,6 +65,7 @@ const EN = {
 const ZH_CN = {
   "h1": "美业从业者免费前后对比照片编辑器",
   "freePill": "免费 · 无需注册",
+  "exitAria": "离开 GlowReady",
   "visitors": "{count} 位访客",
   "visitorOne": "{count} 位访客",
   "previewRegion": "预览",
@@ -215,6 +216,7 @@ const ZH_CN = {
 const ZH_TW = {
   "h1": "美業從業者免費前後對比照片編輯器",
   "freePill": "免費 · 無需註冊",
+  "exitAria": "離開 GlowReady",
   "visitors": "{count} 位訪客",
   "visitorOne": "{count} 位訪客",
   "previewRegion": "預覽",

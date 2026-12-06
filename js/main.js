@@ -356,6 +356,14 @@ subscribe(s => {
   hadPair = pair;
 });
 
+// Exit (X): back to the COSReady page the visitor came from, if they came
+// from one in this tab; otherwise the link opens the COSReady home page.
+$('exit').addEventListener('click', e => {
+  let fromCosready = false;
+  try { fromCosready = /(^|\.)cosready\.ai$/.test(new URL(document.referrer).hostname); } catch {}
+  if (fromCosready && history.length > 1) { e.preventDefault(); history.back(); }
+});
+
 document.querySelectorAll('#listing, .btn-cta').forEach(a => a.addEventListener('click', () => track('cta')));
 render(getState());
 document.documentElement.classList.remove('i18n-pending'); // locale.js hid the page until now

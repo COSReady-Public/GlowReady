@@ -55,7 +55,11 @@ html.i18n-pending body { visibility: hidden; }
 /* Header */
 .site-header { background: #fff; border-bottom: 1px solid var(--line-soft); }
 .site-header__in { max-width: 1180px; margin: 0 auto; padding: 16px clamp(16px,4vw,28px); display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-.brand { display: flex; align-items: baseline; gap: 8px; }
+/* Exit (X): the way out of GlowReady, before the brand */
+.exit { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; margin: -4px -8px -4px -10px; border-radius: 50%; color: var(--muted); }
+.exit:hover { background: var(--line-soft); color: inherit; }
+.exit:focus-visible { outline: 2px solid #9666E9; outline-offset: 2px; }
+.brand { margin-right: auto; display: flex; align-items: baseline; gap: 8px; }
 .brand__name { font-family: var(--font-head); font-weight: 800; font-size: 22px; letter-spacing: -.03em; }
 .brand__by { color: var(--muted); font-weight: 500; font-size: 14px; }
 .brand__by a { color: var(--muted); text-decoration: underline; display: inline-flex; align-items: center; gap: 5px; vertical-align: -3px; }
@@ -251,4 +255,10 @@ select.input { -webkit-appearance: none; appearance: none; padding-right: 40px; 
 @media (max-width: 560px) {
   .site-header__side { flex-direction: column-reverse; align-items: flex-end; gap: 4px; }
   .visitors { font-size: 12px; gap: 6px; }
+  /* Room for the exit X: "by COSReady" sits under the name */
+  .site-header__in { gap: 10px; }
+  .exit { width: 36px; height: 36px; margin: -4px -2px -4px -10px; }
+  .brand { flex-direction: column; align-items: flex-start; gap: 0; min-width: 0; }
+  .brand__name { font-size: 20px; line-height: 1.15; }
+  .brand__by { font-size: 13px; white-space: nowrap; }
 }
